@@ -1,6 +1,6 @@
 cask "flobro" do
-  version "1.3.0"
-  sha256 "f8921400b11fda4d1059733cf1577a7f3130c2eab721df1c0d64398d37c5c866"
+  version "1.3.1"
+  sha256 "9752de6997d55e1bf25423c3209b9c329a76b70bc5617cd5a9ae921efb269965"
 
   url "https://github.com/flobro/flobro-app/releases/download/v#{version}/Flobro_#{version}_universal.dmg"
   name "Flobro"
